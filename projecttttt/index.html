@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Up Tattoo Studios</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0D0D0D;
+    color:white;
+    overflow-x:hidden;
+}
+
+h1,h2,h3{font-family:'Oswald',sans-serif;letter-spacing:1px;}
+a{text-decoration:none;color:white;}
+
+section{padding:80px 60px;}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.6);
+    z-index:1000;
+}
+
+nav a{
+    margin-left:20px;
+    opacity:0.8;
+}
+nav a:hover{color:#E63946;}
+
+/* HERO SLIDER */
+.hero{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:1s;
+}
+
+.hero img.active{opacity:1;}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.8), #0D0D0D);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{font-size:65px;}
+.hero p{margin:15px 0;opacity:0.8;}
+
+/* BUTTON */
+.btn{
+    padding:12px 28px;
+    border-radius:30px;
+    margin:10px;
+    cursor:pointer;
+    border:none;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#E63946;
+    box-shadow:0 0 15px #E63946;
+}
+
+.btn-secondary{
+    border:1px solid white;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* GLASS CARD */
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(230,57,70,0.3);
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* REVIEWS */
+.review{
+    margin-top:20px;
+}
+
+/* CONTACT */
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+    font-size:20px;
+}
+
+/* ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Up Tattoo Studios</h2>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<img src="image.png" class="active">
+<img src="image(1).png">
+<img src="image(2).png">
+<img src="image(3).png">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+<h1>Up Tattoo Studios</h1>
+<p>Ink Your Story. Wear Your Identity.</p>
+<button class="btn btn-primary">Book Appointment</button>
+<button class="btn btn-secondary">View Designs</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade">
+<h2>About Us</h2>
+<p>Professional tattoo studio in Prayagraj delivering premium custom tattoos with strict hygiene, expert artists, and unique artistic vision.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="fade">
+<h2>Services</h2>
+<div class="services">
+<div class="card">3D Realistic Tattoos</div>
+<div class="card">Mandala Tattoos</div>
+<div class="card">Custom Lettering</div>
+<div class="card">Color Ink Tattoos</div>
+<div class="card">Cover-ups & Rework</div>
+<div class="card">Male & Female Tattoos</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="fade">
+<h2>Portfolio</h2>
+<div class="gallery">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGlt0Ljc8gR8BpmI-uT9cmjrQJkfiAHZ7XBewT0TFgYBwCRvboHGzRene4jrrRC7Ywz286LqGczGYxSxgfJPkib-5zRPQPLaWBIvSQz_-Nd6lPhpgV-0Bo77bi0kKlTmP0oudTNxLZYC05O=s1360-w1360-h1020-rw">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEIkVrzuIoLUFJEE5C3qDYwIti8qKiwNAwcKayWanEAiSoJPsz0-U3-SdQSw1MyfHb_9472fYDAhcFZykN0p6msm7qM_6iv51Iuz3yTIKsVxQyGxrfw4Aj2TOWmBIFrbg61S1MbxOjWNPK3=w101-h169-n-k-no-nu">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHpeKJE9wLFIc8KdhiYbR1jIpjknth1v_-y5S3orXtu_n2cKr-1oz_wj_yVrZEJcXZE6OnN1y07PLuAfyQAEvuO5CbaTvc9hmtolWgxZC2zvTnrFOtzDntz4KGalPNY1Owxh2Ly84XzAKuE=w101-h102-n-k-no-nu">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHhXZryBVJv2PwoP2yNJMPNHBuqsGySKILpShMnMwRjMuhm7FqupfKi9F5zMKp3ARxQkn2RPi90ILTtY7ldFgBUCgKl74kJ3vvCNqjBgmTVj43OyEvUpexZebgH1Nv6en3ZFpEfJAnJtMQ2=w101-h102-n-k-no-nu">
+</div>
+</section>
+
+<!-- WHY -->
+<section class="fade">
+<h2>Why Choose Us</h2>
+<ul>
+<li>✔ Experienced Artists</li>
+<li>✔ 100% Hygiene</li>
+<li>✔ Custom Designs</li>
+<li>✔ Affordable Pricing</li>
+</ul>
+</section>
+
+<!-- REVIEWS -->
+<section class="fade">
+<h2>Reviews ⭐ 5.0</h2>
+<div class="card review">"Best tattoo studio vibe ever!"</div>
+<div class="card review">"Clean, professional and insane artwork."</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+<h2>Contact</h2>
+<p>MIG Preetam Nagar Colony, Dhoomanganj, Prayagraj</p>
+<p>+91 89220 98419</p>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="text" placeholder="Phone">
+<textarea placeholder="Message"></textarea>
+<button class="btn btn-primary">Send</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Up Tattoo Studios</p>
+</footer>
+
+<a href="https://wa.me/918922098419" class="whatsapp">💬</a>
+
+<script>
+// HERO SLIDER
+let slides=document.querySelectorAll(".hero img");
+let index=0;
+
+setInterval(()=>{
+slides[index].classList.remove("active");
+index=(index+1)%slides.length;
+slides[index].classList.add("active");
+},4000);
+
+// SCROLL ANIMATION
+let elements=document.querySelectorAll(".fade");
+
+window.addEventListener("scroll",()=>{
+elements.forEach(el=>{
+let top=el.getBoundingClientRect().top;
+if(top<window.innerHeight-100){
+el.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
